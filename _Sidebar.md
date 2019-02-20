@@ -1,4 +1,6 @@
 # Content
 
+***
+
 * Introduction
 * Competitors analysis
