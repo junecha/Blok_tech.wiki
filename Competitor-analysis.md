@@ -1,6 +1,6 @@
 # Intro
 
-Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. 
+Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijda 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5.
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53336115-9d647a80-38fd-11e9-95df-7a796f920db6.png)
 
 ## Inhoud
@@ -10,6 +10,8 @@ Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaa
 * [Tantan](#Tantan)
 
 ## Tinder
+
+Doelgroep: 18+ singles. 
 
 Tinder is een van de populaire dating apps op de markt. Met Tinder kun je andere gebruikers 'beoordelen' door links en rechts te swipen (links = niet leuk, rechts = leuk). Als er twee mensen elkaar naar rechts hebben geswiped, krijgen zij te horen dat zij een 'match' zijn en kunnen deze twee personen met elkaar gaan chatten en dus eventueel een date afspreken.
 Dit is wat de App store van Itunes en Play store over Tinder te zeggen hebben.
@@ -22,6 +24,7 @@ Dit is wat de App store van Itunes en Play store over Tinder te zeggen hebben.
 (Foto's zijn gemaakt op 25 februari 2019 van de Itunes store en Google Play store)
 
 ***
+### Schermen
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53337681-617fe400-3902-11e9-8a88-7dd6314a0281.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53337665-51680480-3902-11e9-9308-29c1582ca77b.png)
 
@@ -46,6 +49,8 @@ Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kie
 
 ## AsianMingle
 
+Doelgroep: Aziaten singles en geïnteresseerden in Aziatische singles
+
 Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor de Aziaten en mensen die meer interesse hebben of graag een Aziatisch iemand willen daten. Asian Mingle werkt weer anders dan Tinder, hier kun je namelijk een oneindige lijst van mensen vinden. Het is dan mogelijk om op hun profielen te klikken en wat extra informatie en foto's te vinden. Door op een hartje te klikken laat je de andere persoon dus weten dat je hem/haar potentieel zou willen daten. 
 
 ### Google Play store
@@ -54,7 +59,7 @@ Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor d
 (Foto's zijn gemaakt op 25 februari 2019 van de Google Play store)
 
 ***
-
+### Schermen
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53341333-904e8800-390b-11e9-95ef-903d912ca046.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53341334-904e8800-390b-11e9-9e86-cd08720c8326.png)
 
@@ -65,14 +70,40 @@ Het maken van een account is niet zo heel erg bijzonder, het is een normale form
 * Erg makkelijk in te komen en mensen ontmoeten.
 * Foto's die geupload worden zijn gecontroleerd door de app zelf.
 * Gebruikers worden snel verwijderd met een pornografische account/foto.
+* Mogelijkheid om account te verwijderen.
 
 ### Cons
 * Niet echt een geschikte app als je een serieuze relatie zou willen.
 * Veel nep accounts.
 * Betalen voor de meeste content en functies.
 
+***
 
 ## Badoo
+
+Doelgroep: singles 18+.
+
+Net als Tinder is Badoo ook een populaire dating app. Het ziet er wel een beetje anders uit, maar heeft dezelfde functionaliteiten als Tinder maar dan iets anders. Badoo is meer geschikt om mensen te ontmoeten die in de buurt zijn. 
+
+### Itunes app store
+![artboard 1](https://user-images.githubusercontent.com/45426792/53348616-b1b77000-391b-11e9-8075-29afb448537d.png)
+### Google Play store
+![artboard 2](https://user-images.githubusercontent.com/45426792/53347282-0c9b9800-3919-11e9-8274-51fe28f76b00.png)
+
+(Foto's zijn gemaakt op 25 februari 2019 van de Itunes store en Google Play store)
+
+***
+### Schermen
+![artboard 3](https://user-images.githubusercontent.com/45426792/53348540-82086800-391b-11e9-8469-7e99be38d239.png)
+![artboard 4](https://user-images.githubusercontent.com/45426792/53348541-82a0fe80-391b-11e9-9719-42792beeef9e.png)
+
+### Pros
+* 
+### Cons
+* Het is niet mogelijk om je account te verwijderen.
+* Mensen die je tegen bent gekomen zien, is creepy.
+* Je moet bijna voor all features betalen om het te kunnen gebruiken.
+
 ## Tantan
 
 
