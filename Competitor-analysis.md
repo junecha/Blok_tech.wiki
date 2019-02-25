@@ -1,6 +1,6 @@
 # Intro
 
-Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijda 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5. 
+Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijdag 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5. 
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53336115-9d647a80-38fd-11e9-95df-7a796f920db6.png)
 
 ## Inhoud
