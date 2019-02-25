@@ -1,6 +1,6 @@
 # Intro
 
-Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijda 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5.
+Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijda 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5. 
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53336115-9d647a80-38fd-11e9-95df-7a796f920db6.png)
 
 ## Inhoud
@@ -97,12 +97,19 @@ Net als Tinder is Badoo ook een populaire dating app. Het ziet er wel een beetje
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53348540-82086800-391b-11e9-8469-7e99be38d239.png)
 ![artboard 4](https://user-images.githubusercontent.com/45426792/53348541-82a0fe80-391b-11e9-9719-42792beeef9e.png)
 
+Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders doet dan Tinder, is dat je jezelf kan beschrijven met tags. Deze tags zijn naar mijn mening makkelijker te zien dan een lap tekst dan Tinder heeft. Verder is het mogelijk om tags zelf in te voeren. Wat Badoo uniek maakt, is dat het zich vooral focust op afstand. De app laat goed zien hoever een persoon van je is. Het gaat zelfs zo ver dat het laat zien wie je 'tegen bent gekomen'. De app geeft dan aan dat je in de buurt was van deze gebruiker op een bepaalde locatie op dezelfde tijd. Je kunt daarna dus de profiel van deze persoon bekijken. Als laatst bestaat er iets als 'streamen. Je filmt dan met je eigen telefoon en gebruikers kunnen er dan voor kiezen om naar je stream te gaan en praten. Wat je filmt is helemaal aan jou en wat je wilt doen.
+
 ### Pros
-* 
+* Het is erg makkelijk de gehele profiel van een gebruiker te zien door de tags.
+* Interface is duidelijk en makkelijk te gebruiken.
+* De app laat zien dat de gebruiker geverifieerd is op verschillende platformen (Social media, telefoonnummer).
+
 ### Cons
-* Het is niet mogelijk om je account te verwijderen.
+* Het verwijderen van je account is erg moeilijk te vinden.
 * Mensen die je tegen bent gekomen zien, is creepy.
 * Je moet bijna voor all features betalen om het te kunnen gebruiken.
+* Er is een populariteit meter.
+* Je moet betalen om je profiel onzichtbaar te maken.
 
 ## Tantan
 
