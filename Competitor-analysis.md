@@ -34,6 +34,7 @@ Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kie
 * Eigen profiel opbouwen.
 * Systeem laat goed zien wat er gebeurd in de achtergrond.
 * Het is mogelijk om je account te verwijderen.
+* Je moet 18 jaar zijn om de app te kunnen gebruiken, als je je leeftijd anders doet, kan je de app niet gebruiken.
 
 ### Cons
 * Tinder zelf doet bijna niks meer na een match tussen twee gebruikers.
@@ -51,6 +52,25 @@ Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor d
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53340689-e28ea980-3909-11e9-8c47-ade81206c0a6.png)
 
 (Foto's zijn gemaakt op 25 februari 2019 van de Google Play store)
+
+***
+
+![artboard 2](https://user-images.githubusercontent.com/45426792/53341333-904e8800-390b-11e9-95ef-903d912ca046.png)
+![artboard 3](https://user-images.githubusercontent.com/45426792/53341334-904e8800-390b-11e9-9e86-cd08720c8326.png)
+
+Het maken van een account is niet zo heel erg bijzonder, het is een normale formulier. Het is mogelijk om de app te gebruiken zonder je locatie aan te zetten. Voor de rest is de app niet zo heel spannend. Je ziet een hele lijst met mensen waar je de profiel van kunt bekijken, liken of mee chatten. Om met iemand te kunnen chatten moet je vijf gouden muntjes spenderen, in het begin krijg je hier 250 van en per dag 50 als je inlogt. Iedere keer dat iemand met je wilt chatten, krijg je 1 tot 3 muntjes. Er is in de app een tab met 'My Fans', hier kan je zien wie er allemaal je profiel hebben geliked. Dit kan in het begin best leuk zijn, maar na een tijdje voelde het een beetje aan als spam voor mij en je moet x aantal muntjes gaan betalen om te kunnen zien wie deze mensen zijn die er tegen je hebben geliked. Deze muntjes kun je ook kopen als je niet een aantal dagen wilt wachten met echt geld. Verder is het systeem een beetje raar, omdat zij gebruik maken van tags. Als je deze tags zou selecteren, krijg je mensen te zien die dezelfde tag hebben gekozen. Als laatst bestaan er chat rooms waar iedereen in kan komen, deze chat rooms hebben een bepaald functie voor de gebruikers. Mijn ervaring met deze chatrooms is niet echt positief. Ik zie de nut hier niet echt van, wat er vaak gebeurd is dat er vooral mannen in zitten die spammen en de chats nooit gebruikt worden waar ze voor bedoeld zijn.
+
+### Pros
+* Een app specifiek voor Asians.
+* Erg makkelijk in te komen en mensen ontmoeten.
+* Foto's die geupload worden zijn gecontroleerd door de app zelf.
+* Gebruikers worden snel verwijderd met een pornografische account/foto.
+
+### Cons
+* Niet echt een geschikte app als je een serieuze relatie zou willen.
+* Veel nep accounts.
+* Betalen voor de meeste content en functies.
+
 
 ## Badoo
 ## Tantan
