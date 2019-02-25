@@ -1,13 +1,13 @@
 # Intro
 
-Om een dating site te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. 
+Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. 
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53336115-9d647a80-38fd-11e9-95df-7a796f920db6.png)
 
 ## Inhoud
-* Tinder
-* Asian Mingle
-* Badoo
-* Tan Tan
+* [Tinder](#Tinder)
+* [Asian Mingle](#AsianMingle)
+* [Badoo](#Badoo)
+* [Tantan](#Tantan)
 
 ## Tinder
 
@@ -25,7 +25,7 @@ Dit is wat de App store van Itunes en Play store over Tinder te zeggen hebben.
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53337681-617fe400-3902-11e9-8a88-7dd6314a0281.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53337665-51680480-3902-11e9-9308-29c1582ca77b.png)
 
-Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kiezen om het met Facebook te connecten of een account aanmaken met je telefoon nummer. In beide gevallen met je altijd een telefoonnummer verbinden aan je account, zodat niet meerdere accounts aan kan maken met dezelfde telefoonnummer. Wat ik erg handig vond aan de aanmeld pagina's is dat iedere scherm maar een actie had per scherm, zodat dit gelijk duidelijk en straight to the point was. Ik vond het wel jammer dat het nodig is om mijn locatie aan te houden bij het gebruik van Tinder, er werd wel uitgelegd waarom dit nodig was dus dat is een plus punt. Als je klaar bent met het registreren, is het tijd om te gaan swipen. Tinder's interface maakt het erg makkelijk om snel mensen te 'beoordelen'. Je ziet in een oogopslag hoe de persoon er uit ziet (De door de persoon geplaatste foto natuurlijk) hoe oud deze persoon is en nog eventuele extra informatie die deze persoon er op heeft gezet. Een minpunt aan Tinder, is dat er niet veel engagement is. Van de mensen waar ik een match mee heb gehad, was er niemand die een gesprek wilde beginnen of voortzetten.
+Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kiezen om het met Facebook te connecten of een account aanmaken met je telefoon nummer. In beide gevallen met je altijd een telefoonnummer verbinden aan je account, zodat niet meerdere accounts aan kan maken met dezelfde telefoonnummer. Wat ik erg handig vond aan de aanmeld pagina's is dat iedere scherm maar een actie had per scherm, zodat dit gelijk duidelijk en straight to the point was. Ik vond het wel jammer dat het nodig is om mijn locatie aan te houden bij het gebruik van Tinder, er werd wel uitgelegd waarom dit nodig was dus dat is een pluspunt. Als je klaar bent met het registreren, is het tijd om te gaan swipen. Tinder's interface maakt het erg makkelijk om snel mensen te 'beoordelen'. Je ziet in een oogopslag hoe de persoon er uit ziet (De door de persoon geplaatste foto natuurlijk) hoe oud deze persoon is en nog eventuele extra informatie die deze persoon erop heeft gezet. Een minpunt aan Tinder, is dat er niet veel engagement is. Van de mensen waar ik een match mee heb gehad, was er niemand die een gesprek wilde beginnen of voortzetten.
 
 ### Pros
 * One action per screen.
@@ -38,4 +38,21 @@ Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kie
 ### Cons
 * Tinder zelf doet bijna niks meer na een match tussen twee gebruikers.
 * Er moet betaald worden voor bepaalde features.
-* Als er perongeluk de verkeerde kant is gewiped, is dit niet meer te herstellen.
+* Als er per ongeluk de verkeerde kant is geswiped, is dit niet meer te herstellen.
+
+***
+
+
+## AsianMingle
+
+Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor de Aziaten en mensen die meer interesse hebben of graag een Aziatisch iemand willen daten. Asian Mingle werkt weer anders dan Tinder, hier kun je namelijk een oneindige lijst van mensen vinden. Het is dan mogelijk om op hun profielen te klikken en wat extra informatie en foto's te vinden. Door op een hartje te klikken laat je de andere persoon dus weten dat je hem/haar potentieel zou willen daten. 
+
+### Google Play store
+![artboard 1](https://user-images.githubusercontent.com/45426792/53340689-e28ea980-3909-11e9-8c47-ade81206c0a6.png)
+
+(Foto's zijn gemaakt op 25 februari 2019 van de Google Play store)
+
+## Badoo
+## Tantan
+
+
