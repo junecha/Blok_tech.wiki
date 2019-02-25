@@ -113,4 +113,10 @@ Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders 
 
 ## Tantan
 
+Doelgroep: Singles (Aziatische app)
+
+Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen noemen het ook wel de Chinese Tinder. 
+
+
+
 
