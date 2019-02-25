@@ -111,6 +111,8 @@ Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders 
 * Er is een populariteit meter.
 * Je moet betalen om je profiel onzichtbaar te maken.
 
+***
+
 ## Tantan
 
 Doelgroep: Singles (Aziatische app)
