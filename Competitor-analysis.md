@@ -24,6 +24,7 @@ Dit is wat de App store van Itunes en Play store over Tinder te zeggen hebben.
 (Foto's zijn gemaakt op 25 februari 2019 van de Itunes store en Google Play store)
 
 ***
+
 ### Schermen
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53337681-617fe400-3902-11e9-8a88-7dd6314a0281.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53337665-51680480-3902-11e9-9308-29c1582ca77b.png)
@@ -59,6 +60,7 @@ Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor d
 (Foto's zijn gemaakt op 25 februari 2019 van de Google Play store)
 
 ***
+
 ### Schermen
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53341333-904e8800-390b-11e9-95ef-903d912ca046.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53341334-904e8800-390b-11e9-9e86-cd08720c8326.png)
@@ -93,6 +95,7 @@ Net als Tinder is Badoo ook een populaire dating app. Het ziet er wel een beetje
 (Foto's zijn gemaakt op 25 februari 2019 van de Itunes store en Google Play store)
 
 ***
+
 ### Schermen
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53348540-82086800-391b-11e9-8469-7e99be38d239.png)
 ![artboard 4](https://user-images.githubusercontent.com/45426792/53348541-82a0fe80-391b-11e9-9719-42792beeef9e.png)
@@ -117,8 +120,23 @@ Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders 
 
 Doelgroep: Singles (Aziatische app)
 
-Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen noemen het ook wel de Chinese Tinder. 
+Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen noemen het ook wel de Chinese Tinder. Tantan is een normale dating app die ongeveer dezelfde functionaliteiten heeft als Tinder, want ook in deze app wordt er geswiped.
+
+### Itune app store
+![artboard 1](https://user-images.githubusercontent.com/45426792/53438374-0d5b2980-3a00-11e9-83d8-d690263a0dac.png)
+### Google Play store
+![artboard 2](https://user-images.githubusercontent.com/45426792/53438238-c1a88000-39ff-11e9-927b-8da66209c00b.png)
+
+(Foto's zijn gemaakt op 25 februari 2019 van de Itunes store en Google Play store)
 
 
+***
 
 
+### Pros
+* Veel functionaliteiten werken ook zonder de betaalde versie.
+* Door de tags functionaliteit, is het erg makkelijk om de gehele profiel van een persoon in een korte tijd te bekijken.
+* App zelf is straight to the point.
+
+### Cons
+* De app is vooral gebruikt door Aziaten, dus voor anderen zou dit geen optimale keuze zijn.
