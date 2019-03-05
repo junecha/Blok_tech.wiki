@@ -1,11 +1,11 @@
 # Intro
 
-Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn gestest van vrijdag 15 februari 2019 tot maandag 25 frebruari 2019 op een android device One Plus 5. 
+Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaan en gekeken wat deze kunnen. In de Play Store heb ik vier apps gevonden en deze voor een week gebruikt. Deze apps waren Tinder, Asian Mingle, Badoo en Tantan. Al deze apps zijn getest van vrijdag 15 februari 2019 tot maandag 25 februari 2019 op een android device One Plus 5. 
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53336115-9d647a80-38fd-11e9-95df-7a796f920db6.png)
 
 ## Inhoud
 * [Tinder](#Tinder)
-* [Asian Mingle](#AsianMingle)
+* [Asian Mingle](#Asian Mingle)
 * [Badoo](#Badoo)
 * [Tantan](#Tantan)
 
@@ -48,7 +48,7 @@ Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kie
 ***
 
 
-## AsianMingle
+## Asian Mingle
 
 Doelgroep: Aziaten singles en geïnteresseerden in Aziatische singles
 
@@ -65,7 +65,7 @@ Asian Mingle is de Aziatische versie van Mingle. Deze app is meer gericht voor d
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53341333-904e8800-390b-11e9-95ef-903d912ca046.png)
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53341334-904e8800-390b-11e9-9e86-cd08720c8326.png)
 
-Het maken van een account is niet zo heel erg bijzonder, het is een normale formulier. Het is mogelijk om de app te gebruiken zonder je locatie aan te zetten. Voor de rest is de app niet zo heel spannend. Je ziet een hele lijst met mensen waar je de profiel van kunt bekijken, liken of mee chatten. Om met iemand te kunnen chatten moet je vijf gouden muntjes spenderen, in het begin krijg je hier 250 van en per dag 50 als je inlogt. Iedere keer dat iemand met je wilt chatten, krijg je 1 tot 3 muntjes. Er is in de app een tab met 'My Fans', hier kan je zien wie er allemaal je profiel hebben geliked. Dit kan in het begin best leuk zijn, maar na een tijdje voelde het een beetje aan als spam voor mij en je moet x aantal muntjes gaan betalen om te kunnen zien wie deze mensen zijn die er tegen je hebben geliked. Deze muntjes kun je ook kopen als je niet een aantal dagen wilt wachten met echt geld. Verder is het systeem een beetje raar, omdat zij gebruik maken van tags. Als je deze tags zou selecteren, krijg je mensen te zien die dezelfde tag hebben gekozen. Als laatst bestaan er chat rooms waar iedereen in kan komen, deze chat rooms hebben een bepaald functie voor de gebruikers. Mijn ervaring met deze chatrooms is niet echt positief. Ik zie de nut hier niet echt van, wat er vaak gebeurd is dat er vooral mannen in zitten die spammen en de chats nooit gebruikt worden waar ze voor bedoeld zijn.
+Het maken van een account is niet zo heel erg bijzonder, het is een normale formulier. Het is mogelijk om de app te gebruiken zonder je locatie aan te zetten. Voor de rest is de app niet zo heel spannend. Je ziet een hele lijst met mensen waar je de profiel van kunt bekijken, liken of mee chatten. Om met iemand te kunnen chatten moet je vijf gouden muntjes spenderen, in het begin krijg je hier 250 van en per dag 50 als je inlogt. Iedere keer dat iemand met je wilt chatten, krijg je 1 tot 3 muntjes. Er is in de app een tab met 'My Fans', hier kan je zien wie er allemaal je profiel hebben geliked. Dit kan in het begin best leuk zijn, maar na een tijdje voelde het een beetje aan als spam voor mij en je moet x aantal muntjes gaan betalen om te kunnen zien wie deze mensen zijn die er tegen je hebben geliked. Deze muntjes kun je ook kopen als je niet een aantal dagen wilt wachten met echt geld. Verder is het systeem een beetje raar, omdat zij gebruik maken van tags. Als je deze tags zou selecteren, krijg je mensen te zien die dezelfde tag hebben gekozen. Als laatst bestaan er chatrooms waar iedereen in kan komen, deze chat rooms hebben een bepaald functie voor de gebruikers. Mijn ervaring met deze chatrooms is niet echt positief. Ik zie de nut hier niet echt van, wat er vaak gebeurd is dat er vooral mannen in zitten die spammen en de chats nooit gebruikt worden waar ze voor bedoeld zijn.
 
 ### Pros
 * Een app specifiek voor Asians.
@@ -100,7 +100,7 @@ Net als Tinder is Badoo ook een populaire dating app. Het ziet er wel een beetje
 ![artboard 3](https://user-images.githubusercontent.com/45426792/53348540-82086800-391b-11e9-8469-7e99be38d239.png)
 ![artboard 4](https://user-images.githubusercontent.com/45426792/53348541-82a0fe80-391b-11e9-9719-42792beeef9e.png)
 
-Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders doet dan Tinder, is dat je jezelf kan beschrijven met tags. Deze tags zijn naar mijn mening makkelijker te zien dan een lap tekst dan Tinder heeft. Verder is het mogelijk om tags zelf in te voeren. Wat Badoo uniek maakt, is dat het zich vooral focust op afstand. De app laat goed zien hoever een persoon van je is. Het gaat zelfs zo ver dat het laat zien wie je 'tegen bent gekomen'. De app geeft dan aan dat je in de buurt was van deze gebruiker op een bepaalde locatie op dezelfde tijd. Je kunt daarna dus de profiel van deze persoon bekijken. Als laatst bestaat er iets als 'streamen. Je filmt dan met je eigen telefoon en gebruikers kunnen er dan voor kiezen om naar je stream te gaan en praten. Wat je filmt is helemaal aan jou en wat je wilt doen.
+Badoo en Tinder hebben beide bijna dezelfde functionaliteiten. Wat Badoo anders doet dan Tinder, is dat je jezelf kan beschrijven met tags. Deze tags zijn naar mijn mening makkelijker te zien dan een lap tekst dan Tinder heeft. Verder is het mogelijk om tags zelf in te voeren. Wat Badoo uniek maakt, is dat het zich vooral focust op afstand. De app laat goed zien hoe ver een persoon van je is. Het gaat zelfs zo ver dat het laat zien wie je 'tegen bent gekomen'. De app geeft dan aan dat je in de buurt was van deze gebruiker op een bepaalde locatie op dezelfde tijd. Je kunt daarna dus de profiel van deze persoon bekijken. Als laatst bestaat er iets als 'streamen. Je filmt dan met je eigen telefoon en gebruikers kunnen er dan voor kiezen om naar je stream te gaan en praten. Wat je filmt is helemaal aan jou en wat je wilt doen.
 
 ### Pros
 * Het is erg makkelijk de gehele profiel van een gebruiker te zien door de tags.
@@ -134,7 +134,7 @@ Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen no
 
 ![artboard 1](https://user-images.githubusercontent.com/45426792/53801287-0fad0e80-3f3f-11e9-9386-e927d2e716b1.png)
 
-Wat me opvalt aan Tantan, is dat de app niet zoveel schermen heeft, maar als nog zijn taak kan uitvoeren als dating app. Alle functionaliteiten van de dating app zitten er in, er is ook een betaalde VIP status die je kan kopen, maar dat heb je niet nodig om de normale functionaliteiten van de app uit te voeren. Ook is het bij Tantan erg gemakkelijk om het profiel van een persoon te bekijken. Doordat Tantan gebruikt maakt van tags, kun je deze op een oogopslag bekijken, verder staat er onder de foto's welke tags hetzelfde zijn qua keuze.
+Wat me opvalt aan Tantan, is dat de app niet zoveel schermen heeft, maar alsnog zijn taak kan uitvoeren als dating app. Alle functionaliteiten van de dating app zitten er in, er is ook een betaalde VIP status die je kan kopen, maar dat heb je niet nodig om de normale functionaliteiten van de app uit te voeren. Ook is het bij Tantan erg gemakkelijk om het profiel van een persoon te bekijken. Doordat Tantan gebruikt maakt van tags, kun je deze op een oogopslag bekijken, verder staat er onder de foto's welke tags hetzelfde zijn qua keuze.
 
 ### Pros
 * Veel functionaliteiten werken ook zonder de betaalde versie.
@@ -143,3 +143,4 @@ Wat me opvalt aan Tantan, is dat de app niet zoveel schermen heeft, maar als nog
 
 ### Cons
 * De app is vooral gebruikt door Aziaten, dus de doelgroep is niet zo divers.
+
