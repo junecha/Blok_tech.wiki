@@ -5,7 +5,7 @@ Om een datingsite te kunnen maken, heb ik gekeken naar dating apps die er bestaa
 
 ## Inhoud
 * [Tinder](#Tinder)
-* [Asian Mingle](#Asian Mingle)
+* [Asian Mingle](#AsianMingle)
 * [Badoo](#Badoo)
 * [Tantan](#Tantan)
 
