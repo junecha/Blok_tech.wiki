@@ -132,6 +132,9 @@ Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen no
 
 ***
 
+![artboard 1](https://user-images.githubusercontent.com/45426792/53801287-0fad0e80-3f3f-11e9-9386-e927d2e716b1.png)
+
+Wat me opvalt aan Tantan, is dat de app niet zoveel schermen heeft, maar als nog zijn taak kan uitvoeren als dating app. Alle functionaliteiten van de dating app zitten er in, er is ook een betaalde VIP status die je kan kopen, maar dat heb je niet nodig om de normale functionaliteiten van de app uit te voeren. Ook is het bij Tantan erg gemakkelijk om het profiel van een persoon te bekijken. Doordat Tantan gebruikt maakt van tags, kun je deze op een oogopslag bekijken, verder staat er onder de foto's welke tags hetzelfde zijn qua keuze.
 
 ### Pros
 * Veel functionaliteiten werken ook zonder de betaalde versie.
@@ -139,4 +142,4 @@ Tantan is een dating app die gemaakt is door een Chinees bedrijf, veel mensen no
 * App zelf is straight to the point.
 
 ### Cons
-* De app is vooral gebruikt door Aziaten, dus voor anderen zou dit geen optimale keuze zijn.
+* De app is vooral gebruikt door Aziaten, dus de doelgroep is niet zo divers.
