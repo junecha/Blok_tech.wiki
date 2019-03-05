@@ -48,7 +48,7 @@ Het was erg makkelijk om bij Tinder een account aan te maken. Je kon hierbij kie
 ***
 
 
-## Asian Mingle
+## AsianMingle
 
 Doelgroep: Aziaten singles en geïnteresseerden in Aziatische singles
 
