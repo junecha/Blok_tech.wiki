@@ -175,3 +175,9 @@ Voordat ik een HTMl ga maken, bepaal ik eerst hoe ik mijn website ongeveer ga in
 ### html elementen
 ![artboard 2](https://user-images.githubusercontent.com/45426792/53805981-f9597f80-3f4b-11e9-812a-73e268985f49.png)
 
+# Branding Style Guide
+
+![Project_Tech](https://user-images.githubusercontent.com/45426792/74244428-ad799380-4ce1-11ea-9bef-c0eea67dd9db.jpg)
+
+
+
