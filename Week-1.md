@@ -144,6 +144,10 @@ Wat me opvalt aan Tantan, is dat de app niet zoveel schermen heeft, maar alsnog 
 ### Cons
 * De app is vooral gebruikt door Aziaten, dus de doelgroep is niet zo divers.
 
+***
+
+### Job Stories
+
 When I am matched with another person on a dating app, I want to be able to talk to this person, so I can engage with the person that I am interested in. 
 
 When I make a profile, I want to be able to upload a picture, so I can express myself better.
