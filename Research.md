@@ -1,6 +1,4 @@
-# Research
-
-## Intro
+# Intro
 Voordat de applicatie gemaakt wordt, doe ik een technical research. Deze technical research gaat vooral om welke packages ik ga gebruiken en template engines
 
 ## Database research
