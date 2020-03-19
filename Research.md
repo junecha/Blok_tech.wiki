@@ -7,7 +7,8 @@ In de lecture worden er al een aantal voorbeelden gegeven over databases: MongoD
 
 ## Template engines
 
-In de lectures kwamen EJS en Pug naar voren, maar ik weet dat er veel meer zijn. Omdat deze twee in de lectur naar voren kwamen, moet daar vast wel een goede reden voor zijn dus heb ik gekozen tussen deze twee. Pug en EJS hebben beide verschillende manieren hoe de html geschreven wordt. </br>
+In de lectures kwamen EJS en Pug naar voren, maar ik weet dat er veel meer zijn. Omdat deze twee in de lectur naar voren kwamen, moet daar vast wel een goede reden voor zijn dus heb ik gekozen tussen deze twee. Pug en EJS hebben beide verschillende manieren hoe de html geschreven wordt.
+
 Pug
 ![Capture1](https://user-images.githubusercontent.com/45426792/77070472-91f15f00-69ea-11ea-98a6-9fc3670a7683.PNG)
 Figuur 1. Code pagina van PugJs. Overgenomen uit Code van PugJS, z.d. (https://pugjs.org/language/code.html).
