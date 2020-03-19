@@ -13,3 +13,24 @@ Ook heb ik een aantal extensions op mijn editor geïnstaleerd:
 
 
 # MoSCoW requirement list
+Must: 
+* Be able to make a user/profile
+* Login into a profile
+* Change user inputed preferences
+
+Should:
+* A secure way to log in
+* Secure password storage
+* Match with other people
+
+Could:
+* Sorting/Filtering users by gaming preferences.
+
+Would: 
+* A way user can interact with each other
+
+
+
+
+
+
