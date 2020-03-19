@@ -7,4 +7,5 @@ Ook heb ik een aantal extensions op mijn editor geïnstaleerd:
 * atom-beautify
 * preview-plus
 * UI-theme [Seti](https://atom.io/themes/seti-ui)
-* Syntax theme [Seti]()
+* Syntax theme [Seti](https://atom.io/themes/seti-ui)
+
