@@ -65,11 +65,11 @@ Door ES6 zijn er wel een aantal dingen veranderd aan de scopes.
 if (true) {
   // if conditional block creeërt nog steeds geen scope
   
-  // name is in de global scope door de 'var' keywoord
+  // name is in de global scope door de 'var' keyword
   var name = 'Chun'
-  //likes in de local scope door de 'let' keywoord
+  //likes in de local scope door de 'let' keyword
   let likes = 'eating'
-  // food is in de local scope door de 'const' keywoord
+  // food is in de local scope door de 'const' keyword
   const food = 'food'
 }
 
