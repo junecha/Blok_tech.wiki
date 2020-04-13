@@ -22,7 +22,7 @@ class User {
 (new User).logName() // Logs User {}
 ```
 
-De value van een context zich anders gedragen als je je function called met het keywoord `new`.
+De value van een context zich anders gedragen als je je function called met het keyword `new`.
 ```javascript
 function logFunction() {
   console.log(this)
