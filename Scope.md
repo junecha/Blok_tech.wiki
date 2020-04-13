@@ -82,3 +82,4 @@ console.log(skills) // Uncaught ReferenceError: food is not defined
 
 ## Bronnen
 Ahmed, H. A. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 13 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-what-is-scope-
+Nederlof, P. N. (z.d.). Objecten in javascript - Scope. Geraadpleegd op 13 april 2020, van https://peterned.home.xs4all.nl/tutorial/scope.html
