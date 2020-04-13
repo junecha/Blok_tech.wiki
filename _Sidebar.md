@@ -1,6 +1,7 @@
 # Content
 ***
 * [Scope](https://github.com/ChunningTatum/Blok_tech/wiki/Scope)
+* [Context](https://github.com/ChunningTatum/Blok_tech/wiki/Context)
 * [Home](https://github.com/ChunningTatum/Blok_tech/wiki)
 * [Week 1](https://github.com/ChunningTatum/Blok_tech/wiki/Benchmark-research)
 * [Week 2](https://github.com/ChunningTatum/Blok_tech/wiki/Wireframes-sketches)
