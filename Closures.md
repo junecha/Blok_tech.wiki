@@ -84,7 +84,24 @@ De concept van closures is gerelateerd naar Lexical Scope. Een closure is gemaak
 12. Nu we weten dat `addTwo` een value heeft, wordt deze naar de variable `b` mee gegeven.
 13. En op lijn 7 wordt `5` in de console geprint.
 
+```javascript
+let c = 4
+function addX(x) {
+  return function(n) {
+     return n + x
+  }
+}
+const addThree = addX(3)
+let d = addThree(c)
+console.log('example partial application', d) // Prints number 7
+```
+1. We declareren een adder function `addX` dat een parameter nodig heeft `(x)` en deze returned dan een andere function.
+2. De returned function neemt ook een parameter en telt daar de de variable `x` erbij.
+3. De variable `x` is onderdeel van de closure. Wanneer de variable `addThree` declared wordt in de local context, wordt het assigned in een function definition and een closure. Deze closure bevat de variable `x`.
+4. Dus wanneer `addThree` gecalled en executed wordt, heeft het toegang bij de variable `x` van zijn closure en de variable `n` die al als een argument werd doorgegeven en daarom als som terug gegeven kan worden.
+
 `The closure is a collection of all the variables in scope at the time of creation of the function.`
+`The way I will always remember closures is through the backpack analogy. When a function gets created and passed around or returned from another function, it carries a backpack with it. And in the backpack are all the variables that were in scope when the function was declared.` 
 
 ## Bronnen
 * de Meulder, O. (2020, 14 februari). I never understood JavaScript closures - DailyJS. Geraadpleegd op 13 april 2020, van https://medium.com/dailyjs/i-never-understood-javascript-closures-9663703368e8
