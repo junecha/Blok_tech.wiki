@@ -11,23 +11,23 @@ var myName;
 console.log(myName)
 myName = 'Chun' // In dit geval is myName nog steeds leeg dus undefined, maar bestaat myName toch wel.
 ```
-In dit voorbeeld hebben we `var` gebruikt en komt `undefined` uit, maar wat als we ES6 gebruiken en keywords zo als `let` en `const` gebruiken. Zoals we hebben besproken in scope, kan je variables accessen door bijv `window.myName` aan te roepen en de value 'Chun' krijgen. We hadden dus ook al gezegd dat `let` en `const` beide in de local scope zitten dus is het niet meer mogelijk om `window.myName` aan te roepen om de value 'Chun' te krijgen. In dit voorbeeld zien we weer dat we het keyword `var`gebruiken om myName1 te declareren, maar ook nog steeds na dat het wordt aangeroepen. Hier zie je dat bij het keyword `var` undefined uit komt en bij `let` en `const` error: myName is not defined uit komt.
+In dit voorbeeld hebben we `var` gebruikt en komt `undefined` uit, maar wat als we ES6 gebruiken en keywords zo als `let` en `const` gebruiken. Zoals we hebben besproken in scope, kan je variables accessen door bijv `window.myName` aan te roepen en de value 'Chun' krijgen. We hadden dus ook al gezegd dat `let` en `const` beide in de local scope zitten dus is het niet meer mogelijk om `window.myName` aan te roepen om de value 'Chun' te krijgen. In dit voorbeeld zien we weer dat we het keyword `var`gebruiken om myName1 te declareren, maar ook nog steeds na dat het wordt aangeroepen. Hier zie je dat bij het keyword `var` undefined uit komt en bij `let` en `const` error: myName is not defined uit komt in de global scope.
 
 ```javascript
 console.log('1a', myName1); // undefined
 if (1) {
  console.log('1b', myName1); // undefined
- var myName1 = ‘Sunil’;
+ var myName1 = ‘Chun’;
 }
 console.log('2a', myName2); // error: myName2 is not defined
 if (1) {
     console.log('2b', myName2); // undefined
-    let myName2 = 'Sunil';
+    let myName2 = 'Chun';
 }
 console.log('3a', myName3); // error: myName3 is not defined
 if (1) {
     console.log('3b', myName3); // undefined
-    const myName3 = 'Sunil';
+    const myName3 = 'Chun';
 }
 ```
 
