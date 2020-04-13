@@ -7,3 +7,4 @@
 * [Week 4](https://github.com/ChunningTatum/Blok_tech/wiki/Linting---Extensions---Req-list)
 * [Scope](https://github.com/ChunningTatum/Blok_tech/wiki/Scope)
 * [Context](https://github.com/ChunningTatum/Blok_tech/wiki/Context)
+* [Hoisting](https://github.com/ChunningTatum/Blok_tech/wiki/Hoisting-in-JavaScript)
