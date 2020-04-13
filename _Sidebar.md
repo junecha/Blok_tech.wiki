@@ -8,3 +8,4 @@
 * [Scope](https://github.com/ChunningTatum/Blok_tech/wiki/Scope)
 * [Context](https://github.com/ChunningTatum/Blok_tech/wiki/Context)
 * [Hoisting](https://github.com/ChunningTatum/Blok_tech/wiki/Hoisting-in-JavaScript)
+* [Closures](https://github.com/ChunningTatum/Blok_tech/wiki/Closures)
